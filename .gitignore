@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+.env/
+.env.*
+
+# Generated gRPC files (optional if you regenerate)
+weather_pb2.py
+weather_pb2_grpc.py
+
+# macOS
+.DS_Store
+
+# VSCode settings
+.vscode/
+
+# Logs
+*.log
+
+# Python eggs
+*.egg-info/
+
+# Others
+*.sqlite3

@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package weather;
+
+// The request: Asking for a city's weather
+message WeatherRequest {
+  string city = 1;
+}
+
+// The response: Getting the temperature
+message WeatherResponse {
+  float temperature = 1;
+  string conditions = 2;
+}
+
+// The Service: The actual "action" we can perform
+service WeatherProvider {
+  rpc GetWeather (WeatherRequest) returns (WeatherResponse);
+}
